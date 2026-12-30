@@ -18,7 +18,7 @@
 <!--  PROFILE BADGES & QUICK CONNECT                        -->
 <!-- ===================================================== -->
 <p align="center">
-  <a href="https://mohansathiamoorthy007.github.io/Portfolio/">
+  <a href="https://portfolio-weld-phi-6js8k98qee.vercel.app/">
     <img src="https://img.shields.io/badge/%F0%9F%8C%90_VIEW_MY_PORTFOLIO-0ea5e9?style=for-the-badge" alt="View My Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=MohanSathiamoorthy007&style=for-the-badge&color=1e293b&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <b>🔗 <a href="https://mohansathiamoorthy007.github.io/Portfolio/">View My Portfolio →</a></b>
+  <b>🔗 <a href="https://portfolio-weld-phi-6js8k98qee.vercel.app/">View My Portfolio →</a></b>
 </p>
 
 <!--
